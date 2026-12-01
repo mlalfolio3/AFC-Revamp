@@ -301,7 +301,7 @@ $popular_searches = [
     </li>
   </template>
 </div>
-<?php if (($_GET['minicart'] ?? '') === 'demo' && !empty($minicart_demo)):
+<?php if ((($_GET['minicart'] ?? '') === 'demo' || is_static_build()) && !empty($minicart_demo)):
   $demo = array_map(fn ($i) => ['url' => store_url($i['url']), 'image' => asset($i['image'])] + $i, $minicart_demo); ?>
-<script type="application/json" id="minicart-demo"><?= json_encode($demo, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_SLASHES) ?></script>
+<script type="application/json" id="minicart-demo"<?= is_static_build() ? ' data-when-query="minicart=demo"' : '' ?>><?= json_encode($demo, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_SLASHES) ?></script>
 <?php endif; ?>

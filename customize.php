@@ -22,10 +22,10 @@ foreach ($product['dimensions'] as $d) {
     if ($d[0] === 'W') { $frame_w = (float) trim($d[2], '"'); }
 }
 $config = [
-    'product' => ['name' => $product['name'], 'sku' => $product['sku'], 'width' => $frame_w, 'url' => base_path() . 'product.php', 'line' => $product['name'] . ' Wood Picture Frame'],
+    'product' => ['name' => $product['name'], 'sku' => $product['sku'], 'width' => $frame_w, 'url' => page('product'), 'line' => $product['name'] . ' Wood Picture Frame'],
     'frames' => array_map(fn ($f) => $f + ['thumb' => asset($f['image'])], $cz_frames), 'framePid' => $product['pid'],
     'services' => $cz_services, 'acrylics' => $cz_acrylics, 'mounts' => $cz_mounts, 'mats' => $cz_mats, 'rates' => $cz_rates,
-    'cartUrl' => base_path() . 'cart.php?added=1', 'listUrl' => base_path() . 'category.php',
+    'cartUrl' => page('cart', '?added=1'), 'listUrl' => page('category'),
 ];
 $fractions = ['0' => '0', '0.125' => '1/8', '0.25' => '1/4', '0.375' => '3/8', '0.5' => '1/2', '0.625' => '5/8', '0.75' => '3/4', '0.875' => '7/8'];
 
@@ -112,7 +112,7 @@ require __DIR__ . '/partials/head.php';
         <p class="cz-panel__eyebrow"><span data-cz-sku-line>SKU: <?= e($product['sku']) ?></span></p>
         <h1 class="cz-panel__name" id="cz-title" data-cz-name><?= e($product['name']) ?></h1>
       </div>
-      <a class="cz-panel__close" href="<?= e(base_path() . 'product.php') ?>" aria-label="Close customizer and return to the product"><?= icon('close') ?></a>
+      <a class="cz-panel__close" href="<?= e(page('product')) ?>" aria-label="Close customizer and return to the product"><?= icon('close') ?></a>
     </header>
 
     <nav class="cz-steps" aria-label="Customization steps">

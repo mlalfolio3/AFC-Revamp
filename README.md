@@ -61,3 +61,35 @@ destination stays the same. The header mega menu, the mobile drawer, and the foo
   - Deliberate deviations: the hero and banner titles are larger than H1 (60px max, close to the live site's 48/64). Sale links use a darker Camera Shutter (`#C93D1B`), because the original fails text contrast on white.
 - **Product cards:** they show no prices on purpose. Custom frames are priced by size, so live prices should come from the catalog.
 - **Logos:** `af-logo-2x.png` and `af-logo-white.png` are transparent, retina versions made from the store logo.
+
+## Static export (GitHub Pages)
+
+The client preview is published as plain HTML/CSS/JS in `docs/`. It needs no PHP, Node.js or server,
+and all links and asset paths are relative, so it works from any folder (for example
+`https://<user>.github.io/AFG-Revamp/`).
+
+**Rebuild after any change** (PHP is only needed for this step):
+
+```
+php tools/build-static.php
+```
+
+This renders `index`, `category`, `product`, `customize`, `cart` and `checkout` to `docs/*.html`,
+copies `assets/` into `docs/assets/`, and adds `docs/.nojekyll`. The build fails if any page
+errors or still contains a `.php` link or a local server path. Commit `docs/` together with the source change.
+
+How it works: the build renders each page with `AF_STATIC` defined. In that mode `includes/config.php`
+returns relative paths (`base_path()` is empty), `page('cart')` gives `cart.html` instead of `cart.php`,
+and the header always includes the mini cart sample items, which `minicart.js` shows only on
+`?minicart=demo`. All PHP loops, includes, data files and the Yotpo review cache are resolved at
+build time. Served by PHP, the site behaves exactly as before.
+
+What stays front-end only in the preview: the cart, mini cart and saved designs live in the browser
+(`localStorage`). Search, coupon and gift card forms, and every link not built in this prototype, go to
+www.americanframe.com. The newsletter posts to HubSpot as before.
+
+**Publish on GitHub Pages:**
+1. Commit and push the project, including `docs/`, to GitHub.
+2. In the repository open **Settings → Pages**.
+3. Under **Build and deployment** choose **Source: Deploy from a branch**, **Branch: `main`**, folder **`/docs`**, then **Save**.
+4. After a minute the site is live at `https://<user>.github.io/<repository>/` (`index.html` is the homepage).

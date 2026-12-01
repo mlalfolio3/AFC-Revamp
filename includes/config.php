@@ -12,6 +12,25 @@ const AF_STORE_URL = 'https://www.americanframe.com';
 /** Asset cache-busting version. Bump when CSS/JS changes. */
 const AF_ASSET_VERSION = '11.10.2';
 
+/**
+ * Static build (tools/build-static.php defines AF_STATIC): pages link to each other as
+ * relative "*.html" files so the export runs from any folder, e.g. GitHub Pages /AFG-Revamp/.
+ * Served by PHP (AF_STATIC undefined), everything works exactly as before.
+ */
+function is_static_build(): bool
+{
+    return defined('AF_STATIC') && AF_STATIC;
+}
+
+/** URL of one of this prototype's pages: page('cart') → "/AFC-Revamp/cart.php" (PHP) or "cart.html" (static). */
+function page(string $name, string $suffix = ''): string
+{
+    if ($name === 'index') {
+        return (is_static_build() ? 'index.html' : base_path()) . $suffix;
+    }
+    return base_path() . $name . (is_static_build() ? '.html' : '.php') . $suffix;
+}
+
 /** Escape output for HTML. */
 function e(?string $value): string
 {
@@ -26,16 +45,16 @@ function store_url(string $path = '/'): string
     }
     // Pages built in this prototype open locally; everything else goes to the live store.
     $local = [
-        ''                                         => '',
-        'picture-frames/american-hardwoods-elite' => 'category.php',
-        'forme-walnut-x-black-lip'                => 'product.php',
-        'checkout/cart'                           => 'cart.php',
-        'checkout'                                => 'checkout.php',
+        ''                                         => 'index',
+        'picture-frames/american-hardwoods-elite' => 'category',
+        'forme-walnut-x-black-lip'                => 'product',
+        'checkout/cart'                           => 'cart',
+        'checkout'                                => 'checkout',
     ];
     $key = trim((string) parse_url($path, PHP_URL_PATH), '/');
     if (array_key_exists($key, $local) && parse_url($path, PHP_URL_QUERY) === null) {
         $frag = parse_url($path, PHP_URL_FRAGMENT);
-        return base_path() . $local[$key] . ($frag ? '#' . $frag : '');
+        return page($local[$key], $frag ? '#' . $frag : '');
     }
     return AF_STORE_URL . '/' . ltrim($path, '/');
 }
@@ -46,7 +65,7 @@ function store_url(string $path = '/'): string
  */
 function nav_url(string $path): string
 {
-    return base_path() . 'category.php';
+    return page('category');
 }
 
 /**
@@ -55,19 +74,22 @@ function nav_url(string $path): string
  */
 function product_url(string $path): string
 {
-    return base_path() . 'product.php';
+    return page('product');
 }
 
 /** Customize buttons open the frame customizer (prototype: one product). */
 function customize_url(string $path): string
 {
-    return base_path() . 'customize.php';
+    return page('customize');
 }
 
 /** URL path of this project's root (e.g. "/AFC-Revamp/"), so asset URLs work from HTML, CSS variables and JS alike. */
 function base_path(): string
 {
     static $base = null;
+    if (is_static_build()) {
+        return '';   // static export: every page sits in the site root, so paths stay relative
+    }
     if ($base === null) {
         $dir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/'));
         $base = ($dir === '.' || $dir === '/') ? '/' : rtrim($dir, '/') . '/';
@@ -75,7 +97,7 @@ function base_path(): string
     return $base;
 }
 
-/** Root-relative asset URL. */
+/** Asset URL (root-relative under PHP, relative in the static export). */
 function asset(string $path): string
 {
     return base_path() . 'assets/' . ltrim($path, '/');

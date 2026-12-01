@@ -23,6 +23,10 @@
   var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
   var threshold = parseFloat(root.getAttribute('data-free-shipping')) || 0;
   var MAX_QTY = 99;
+  // Sample items for previews. PHP prints #minicart-demo only on ?minicart=demo; the static
+  // export always prints it with data-when-query, so check the URL here instead.
+  var demoEl = document.getElementById('minicart-demo');
+  if (demoEl && demoEl.dataset.whenQuery && location.search.indexOf(demoEl.dataset.whenQuery) < 0) demoEl = null;
 
   var els = {
     items: $('[data-minicart-items]'),
@@ -131,7 +135,7 @@
 
     if (window.AFHeader) window.AFHeader.setCartCount(t.qty);
     // Prototype persistence so the cart survives page loads (Magento keeps the real quote server-side).
-    try { if (!document.getElementById('minicart-demo')) localStorage.setItem('af-cart', JSON.stringify(items)); } catch (err) { /* storage unavailable */ }
+    try { if (!demoEl) localStorage.setItem('af-cart', JSON.stringify(items)); } catch (err) { /* storage unavailable */ }
     document.dispatchEvent(new CustomEvent('af-cart:render', { detail: { items: api.getItems(), totals: t } }));
   }
 
@@ -216,9 +220,8 @@
   window.AFMiniCart = api;
 
   /* ------------------------------------------------------------ initial state */
-  var demo = document.getElementById('minicart-demo');
   var initial = [];
-  if (demo) { try { initial = JSON.parse(demo.textContent); } catch (err) { initial = []; } }
+  if (demoEl) { try { initial = JSON.parse(demoEl.textContent); } catch (err) { initial = []; } }
   else { try { initial = JSON.parse(localStorage.getItem('af-cart') || '[]') || []; } catch (err) { initial = []; } }
   api.setItems(initial);
 })();
