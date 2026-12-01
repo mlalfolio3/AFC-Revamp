@@ -1,0 +1,1004 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.classList.add('js');</script>
+  <meta name="color-scheme" content="light">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Cart | American Frame</title>
+  <meta name="description" content="Review the items in your American Frame cart.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/x-icon" href="https://www.americanframe.com/media/favicon/stores/1/favicon.ico">
+  <link rel="canonical" href="https://www.americanframe.com/checkout/cart/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Google Fonts only: Montserrat (UI/body) + Roboto Slab (headings). No paid fonts or icon fonts. -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&family=Roboto+Slab:wght@300..600&display=swap">
+      <link rel="stylesheet" href="assets/css/base.css?v=11.10.2">
+    <link rel="stylesheet" href="assets/css/header.css?v=11.10.2">
+    <link rel="stylesheet" href="assets/css/footer.css?v=11.10.2">
+    <link rel="stylesheet" href="assets/css/home.css?v=11.10.2">
+    <link rel="stylesheet" href="assets/css/category.css?v=11.10.2">
+    <link rel="stylesheet" href="assets/css/cart.css?v=11.10.2">
+    <script src="assets/js/main.js?v=11.10.2" defer></script>
+  <script src="assets/js/minicart.js?v=11.10.2" defer></script>
+    <script src="assets/js/category.js?v=11.10.2" defer></script>
+    <script src="assets/js/cart.js?v=11.10.2" defer></script>
+  </head>
+<body class="page-cart">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20.5c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M5 8h14l-1 12.5H6L5 8Z"/><path d="M9 10.5V6.8a3 3 0 0 1 6 0v3.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M5 3.5h3.5l1.8 4.6-2.3 1.4a11 11 0 0 0 6.5 6.5l1.4-2.3 4.6 1.8V19a1.6 1.6 0 0 1-1.7 1.6A16.5 16.5 0 0 1 3.4 5.2 1.6 1.6 0 0 1 5 3.5Z"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M2.5 6h11v10h-11zM13.5 9.5h4l3.5 3.5V16h-7.5z"/><circle cx="6.5" cy="17.5" r="1.8" fill="var(--icon-fill, #fff)"/><circle cx="17" cy="17.5" r="1.8" fill="var(--icon-fill, #fff)"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.4-1.5 7.1 5-2.5 5 2.5-1.5-7.1"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4.5h12.5l-2.5 4 2.5 4H5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-frame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/><path d="m3 3 4 4m14-4-4 4M3 21l4-4m14 4-4-4"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4m-4.5 4.5L12 4l4.5 4.5M4 15v4.5h16V15"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.3 0 1.8-1 1.3-2-.6-1.3.3-2.5 1.7-2.5h2.2a3.3 3.3 0 0 0 3.3-3.4C20.5 7.2 16.7 3.5 12 3.5Z"/><circle cx="7.8" cy="11.5" r="1"/><circle cx="10.5" cy="7.8" r="1"/><circle cx="15" cy="8.2" r="1"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m3 16.5 13.5-13.5 4.5 4.5L7.5 21z"/><path d="m7 12.5 2 2m1-5 2 2m1-5 2 2" stroke-linecap="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></symbol>
+    <symbol id="i-star-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></symbol>
+    <symbol id="i-verified" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="m7.5 12.3 3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pinterest" viewBox="0 0 24 24" fill="currentColor"><path d="M12.3 2.5C7 2.5 4.3 6.3 4.3 9.5c0 1.9.7 3.6 2.3 4.3.3.1.5 0 .6-.3l.2-.9c.1-.3 0-.4-.2-.7-.5-.6-.8-1.3-.8-2.4 0-3 2.3-5.8 5.9-5.8 3.2 0 5 2 5 4.6 0 3.5-1.5 6.4-3.8 6.4-1.3 0-2.2-1-1.9-2.3.4-1.5 1.1-3.2 1.1-4.3 0-1-.5-1.8-1.6-1.8-1.3 0-2.3 1.3-2.3 3.1 0 1.1.4 1.9.4 1.9l-1.5 6.5c-.4 1.9-.1 4.3 0 4.5 0 .1.2.2.3 0 .1-.1 1.5-1.9 2-3.6l.8-3c.4.7 1.5 1.4 2.7 1.4 3.6 0 6-3.3 6-7.6 0-3.3-2.8-6.4-7.1-6.4Z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.7 2 12 2 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.7 19 12 19 12 19s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.5.4-4.8.4-4.8s0-3.3-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3.5h3l-6.6 7.5 7.8 9.5h-6.1l-4.8-5.9-5.5 5.9h-3l7-7.9-7.5-9.1h6.2l4.3 5.4 5.2-5.4Zm-1 15.3h1.7L7.6 5.1H5.8l10.7 13.7Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3.2v11.5H3V9Zm5.4 0h3v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.2 2.4 4.2 5.4v6.4h-3.1v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8h-3.2V9Z"/></symbol>
+      <symbol id="i-thumb-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M7 10.5v9H4v-9h3Zm0 0 4-7c1.3 0 2.2 1 2 2.3L12.5 9.5H18a2 2 0 0 1 2 2.3l-1.1 6.2a2 2 0 0 1-2 1.5H7"/></symbol>
+    <symbol id="i-thumb-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M7 13.5v-9H4v9h3Zm0 0 4 7c1.3 0 2.2-1 2-2.3l-.5-3.7H18a2 2 0 0 0 2-2.3l-1.1-6.2a2 2 0 0 0-2-1.5H7"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <!-- Payment marks: Simple Icons (CC0) -->
+    <symbol id="i-pay-visa" viewBox="0 0 24 24" fill="currentColor"><path d="M9.112 8.262L5.97 15.758H3.92L2.374 9.775c-.094-.368-.175-.503-.461-.658C1.447 8.864.677 8.627 0 8.479l.046-.217h3.3a.904.904 0 01.894.764l.817 4.338 2.018-5.102zm8.033 5.049c.008-1.979-2.736-2.088-2.717-2.972.006-.269.262-.555.822-.628a3.66 3.66 0 011.913.336l.34-1.59a5.207 5.207 0 00-1.814-.333c-1.917 0-3.266 1.02-3.278 2.479-.012 1.079.963 1.68 1.698 2.04.756.367 1.01.603 1.006.931-.005.504-.602.725-1.16.734-.975.015-1.54-.263-1.992-.473l-.351 1.642c.453.208 1.289.39 2.156.398 2.037 0 3.37-1.006 3.377-2.564m5.061 2.447H24l-1.565-7.496h-1.656a.883.883 0 00-.826.55l-2.909 6.946h2.036l.405-1.12h2.488zm-2.163-2.656l1.02-2.815.588 2.815zm-8.16-4.84l-1.603 7.496H8.34l1.605-7.496z"/></symbol>
+    <symbol id="i-pay-mastercard" viewBox="0 0 24 24" fill="currentColor"><path d="M11.343 18.031c.058.049.12.098.181.146-1.177.783-2.59 1.238-4.107 1.238C3.32 19.416 0 16.096 0 12c0-4.095 3.32-7.416 7.416-7.416 1.518 0 2.931.456 4.105 1.238-.06.051-.12.098-.165.15C9.6 7.489 8.595 9.688 8.595 12c0 2.311 1.001 4.51 2.748 6.031zm5.241-13.447c-1.52 0-2.931.456-4.105 1.238.06.051.12.098.165.15C14.4 7.489 15.405 9.688 15.405 12c0 2.31-1.001 4.507-2.748 6.031-.058.049-.12.098-.181.146 1.177.783 2.588 1.238 4.107 1.238C20.68 19.416 24 16.096 24 12c0-4.094-3.32-7.416-7.416-7.416zM12 6.174c-.096.075-.189.15-.28.231C10.156 7.764 9.169 9.765 9.169 12c0 2.236.987 4.236 2.551 5.595.09.08.185.158.28.232.096-.074.189-.152.28-.232 1.563-1.359 2.551-3.359 2.551-5.595 0-2.235-.987-4.236-2.551-5.595-.09-.08-.184-.156-.28-.231z"/></symbol>
+    <symbol id="i-pay-amex" viewBox="0 0 24 24" fill="currentColor"><path d="M16.015 14.378c0-.32-.135-.496-.344-.622-.21-.12-.464-.135-.81-.135h-1.543v2.82h.675v-1.027h.72c.24 0 .39.024.478.125.12.13.104.38.104.55v.35h.66v-.555c-.002-.25-.017-.376-.108-.516-.06-.08-.18-.18-.33-.234l.02-.008c.18-.072.48-.297.48-.747zm-.87.407l-.028-.002c-.09.053-.195.058-.33.058h-.81v-.63h.824c.12 0 .24 0 .33.05.098.048.156.147.15.255 0 .12-.045.215-.134.27zM20.297 15.837H19v.6h1.304c.676 0 1.05-.278 1.05-.884 0-.28-.066-.448-.187-.582-.153-.133-.392-.193-.73-.207l-.376-.015c-.104 0-.18 0-.255-.03-.09-.03-.15-.105-.15-.21 0-.09.017-.166.09-.21.083-.046.177-.066.272-.06h1.23v-.602h-1.35c-.704 0-.958.437-.958.84 0 .9.776.855 1.407.87.104 0 .18.015.225.06.046.03.082.106.082.18 0 .077-.035.15-.08.18-.06.053-.15.07-.277.07zM0 0v10.096L.81 8.22h1.75l.225.464V8.22h2.043l.45 1.02.437-1.013h6.502c.295 0 .56.057.756.236v-.23h1.787v.23c.307-.17.686-.23 1.12-.23h2.606l.24.466v-.466h1.918l.254.465v-.466h1.858v3.948H20.87l-.36-.6v.585h-2.353l-.256-.63h-.583l-.27.614h-1.213c-.48 0-.84-.104-1.08-.24v.24h-2.89v-.884c0-.12-.03-.12-.105-.135h-.105v1.036H6.067v-.48l-.21.48H4.69l-.202-.48v.465H2.235l-.256-.624H1.4l-.256.624H0V24h23.786v-7.108c-.27.135-.613.18-.973.18H21.09v-.255c-.21.165-.57.255-.914.255H14.71v-.9c0-.12-.018-.12-.12-.12h-.075v1.022h-1.8v-1.066c-.298.136-.643.15-.928.136h-.214v.915h-2.18l-.54-.617-.57.6H4.742v-3.93h3.61l.518.602.554-.6h2.412c.28 0 .74.03.942.225v-.24h2.177c.202 0 .644.045.903.225v-.24h3.265v.24c.163-.164.508-.24.803-.24h1.89v.24c.194-.15.464-.24.84-.24h1.176V0H0zM21.156 14.955c.004.005.006.012.01.016.01.01.024.01.032.02l-.042-.035zM23.828 13.082h.065v.555h-.065zM23.865 15.03v-.005c-.03-.025-.046-.048-.075-.07-.15-.153-.39-.215-.764-.225l-.36-.012c-.12 0-.194-.007-.27-.03-.09-.03-.15-.105-.15-.21 0-.09.03-.16.09-.204.076-.045.15-.05.27-.05h1.223v-.588h-1.283c-.69 0-.96.437-.96.84 0 .9.78.855 1.41.87.104 0 .18.015.224.06.046.03.076.106.076.18 0 .07-.034.138-.09.18-.045.056-.136.07-.27.07h-1.288v.605h1.287c.42 0 .734-.118.9-.36h.03c.09-.134.135-.3.135-.523 0-.24-.045-.39-.135-.526zM18.597 14.208v-.583h-2.235V16.458h2.235v-.585h-1.57v-.57h1.533v-.584h-1.532v-.51M13.51 8.787h.685V11.6h-.684zM13.126 9.543l-.007.006c0-.314-.13-.5-.34-.624-.217-.125-.47-.135-.81-.135H10.43v2.82h.674v-1.034h.72c.24 0 .39.03.487.12.122.136.107.378.107.548v.354h.677v-.553c0-.25-.016-.375-.11-.516-.09-.107-.202-.19-.33-.237.172-.07.472-.3.472-.75zm-.855.396h-.015c-.09.054-.195.056-.33.056H11.1v-.623h.825c.12 0 .24.004.33.05.09.04.15.128.15.25s-.047.22-.134.266zM15.92 9.373h.632v-.6h-.644c-.464 0-.804.105-1.02.33-.286.3-.362.69-.362 1.11 0 .512.123.833.36 1.074.232.238.645.31.97.31h.78l.255-.627h1.39l.262.627h1.36v-2.11l1.272 2.11h.95l.002.002V8.786h-.684v1.963l-1.18-1.96h-1.02V11.4L18.11 8.744h-1.004l-.943 2.22h-.3c-.177 0-.362-.03-.468-.134-.125-.15-.186-.36-.186-.662 0-.285.08-.51.194-.63.133-.135.272-.165.516-.165zm1.668-.108l.464 1.118v.002h-.93l.466-1.12zM2.38 10.97l.254.628H4V9.393l.972 2.205h.584l.973-2.202.015 2.202h.69v-2.81H6.118l-.807 1.904-.876-1.905H3.343v2.663L2.205 8.787h-.997L.01 11.597h.72l.26-.626h1.39zm-.688-1.705l.46 1.118-.003.002h-.915l.457-1.12zM11.856 13.62H9.714l-.85.923-.825-.922H5.346v2.82H8l.855-.932.824.93h1.302v-.94h.838c.6 0 1.17-.164 1.17-.945l-.006-.003c0-.78-.598-.93-1.128-.93zM7.67 15.853l-.014-.002H6.02v-.557h1.47v-.574H6.02v-.51H7.7l.733.82-.764.824zm2.642.33l-1.03-1.147 1.03-1.108v2.253zm1.553-1.258h-.885v-.717h.885c.24 0 .42.098.42.344 0 .243-.15.372-.42.372zM9.967 9.373v-.586H7.73V11.6h2.237v-.58H8.4v-.564h1.527V9.88H8.4v-.507"/></symbol>
+    <symbol id="i-pay-discover" viewBox="0 0 24 24" fill="currentColor"><path d="M14.58 12a2.023 2.023 0 1 1-2.025-2.023h.002c1.118 0 2.023.906 2.023 2.023zm-5.2-2.001c-1.124 0-2.025.884-2.025 1.99 0 1.118.878 1.984 2.007 1.984.319 0 .593-.063.93-.221v-.873c-.296.297-.559.416-.895.416-.747 0-1.277-.542-1.277-1.312 0-.73.547-1.306 1.243-1.306.354 0 .622.126.93.428v-.873a1.898 1.898 0 0 0-.913-.233zm-3.352 1.545c-.445-.165-.576-.273-.576-.479 0-.239.233-.422.553-.422.222 0 .405.091.598.308l.388-.508a1.665 1.665 0 0 0-1.117-.422c-.673 0-1.186.467-1.186 1.089 0 .524.239.792.936 1.043.291.103.438.171.513.217a.456.456 0 0 1 .222.394c0 .308-.245.536-.576.536-.354 0-.639-.177-.809-.507l-.479.461c.342.502.752.724 1.317.724.771 0 1.311-.513 1.311-1.249-.002-.603-.252-.876-1.095-1.185zM24 10.3a.29.29 0 0 1-.288.291.29.29 0 0 1-.291-.291v-.003A.29.29 0 1 1 24 10.3zm-.059.001a.235.235 0 0 0-.231-.239.234.234 0 0 0-.232.239c0 .132.104.239.232.239a.235.235 0 0 0 .231-.239zM3.472 13.887h.742v-3.803h-.742v3.803zm12.702-1.248l-1.014-2.554h-.81l1.614 3.9h.399l1.643-3.9h-.804l-1.028 2.554zm2.166 1.248h2.104v-.644h-1.362v-1.027h1.312v-.644h-1.312v-.844h1.362v-.644H18.34v3.803zm5.409-3.557l.11.138h-.097l-.094-.13v.13h-.08v-.334h.107c.081 0 .126.036.126.103.001.046-.025.08-.072.093zm-.006-.092c0-.029-.021-.043-.06-.043h-.014v.087h.014c.039 0 .06-.014.06-.044zm-1.228 2.047l1.197 1.602H22.8l-1.027-1.528h-.097v1.528h-.741v-3.803h1.1c.855 0 1.346.411 1.346 1.123 0 .583-.308.965-.866 1.078zm.103-1.038c0-.37-.251-.563-.713-.563h-.228v1.152h.217c.473-.001.724-.207.724-.589zm-19.487.742a1.91 1.91 0 0 1-.69 1.46c-.365.303-.781.439-1.357.439H.001v-3.803H1.09c1.202 0 2.041.781 2.041 1.904zm-.764-.006c0-.364-.154-.718-.411-.947-.245-.222-.536-.308-1.015-.308H.742v2.515h.199c.479 0 .782-.092 1.015-.302.256-.228.411-.593.411-.958z"/></symbol>
+    <symbol id="i-pay-paypal" viewBox="0 0 24 24" fill="currentColor"><path d="M7.016 19.198h-4.2a.562.562 0 0 1-.555-.65L5.093.584A.692.692 0 0 1 5.776 0h7.222c3.417 0 5.904 2.488 5.846 5.5-.006.25-.027.5-.066.747A6.794 6.794 0 0 1 12.071 12H8.743a.69.69 0 0 0-.682.583l-.325 2.056-.013.083-.692 4.39-.015.087zM19.79 6.142c-.01.087-.01.175-.023.261a7.76 7.76 0 0 1-7.695 6.598H9.007l-.283 1.795-.013.083-.692 4.39-.134.843-.014.088H6.86l-.497 3.15a.562.562 0 0 0 .555.65h3.612c.34 0 .63-.249.683-.585l.952-6.031a.692.692 0 0 1 .683-.584h2.126a6.793 6.793 0 0 0 6.707-5.752c.306-1.95-.466-3.744-1.89-4.906z"/></symbol>
+    <symbol id="i-pay-applepay" viewBox="0 0 24 24" fill="currentColor"><path d="M2.15 4.318a42.16 42.16 0 0 0-.454.003c-.15.005-.303.013-.452.04a1.44 1.44 0 0 0-1.06.772c-.07.138-.114.278-.14.43-.028.148-.037.3-.04.45A10.2 10.2 0 0 0 0 6.222v11.557c0 .07.002.138.003.207.004.15.013.303.04.452.027.15.072.291.142.429a1.436 1.436 0 0 0 .63.63c.138.07.278.115.43.142.148.027.3.036.45.04l.208.003h20.194l.207-.003c.15-.004.303-.013.452-.04.15-.027.291-.071.428-.141a1.432 1.432 0 0 0 .631-.631c.07-.138.115-.278.141-.43.027-.148.036-.3.04-.45.002-.07.003-.138.003-.208l.001-.246V6.221c0-.07-.002-.138-.004-.207a2.995 2.995 0 0 0-.04-.452 1.446 1.446 0 0 0-1.2-1.201 3.022 3.022 0 0 0-.452-.04 10.448 10.448 0 0 0-.453-.003zm0 .512h19.942c.066 0 .131.002.197.003.115.004.25.01.375.032.109.02.2.05.287.094a.927.927 0 0 1 .407.407.997.997 0 0 1 .094.288c.022.123.028.258.031.374.002.065.003.13.003.197v11.552c0 .065 0 .13-.003.196-.003.115-.009.25-.032.375a.927.927 0 0 1-.5.693 1.002 1.002 0 0 1-.286.094 2.598 2.598 0 0 1-.373.032l-.2.003H1.906c-.066 0-.133-.002-.196-.003a2.61 2.61 0 0 1-.375-.032c-.109-.02-.2-.05-.288-.094a.918.918 0 0 1-.406-.407 1.006 1.006 0 0 1-.094-.288 2.531 2.531 0 0 1-.032-.373 9.588 9.588 0 0 1-.002-.197V6.224c0-.065 0-.131.002-.197.004-.114.01-.248.032-.375.02-.108.05-.199.094-.287a.925.925 0 0 1 .407-.406 1.03 1.03 0 0 1 .287-.094c.125-.022.26-.029.375-.032.065-.002.131-.002.196-.003zm4.71 3.7c-.3.016-.668.199-.88.456-.191.22-.36.58-.316.918.338.03.675-.169.888-.418.205-.258.345-.603.308-.955zm2.207.42v5.493h.852v-1.877h1.18c1.078 0 1.835-.739 1.835-1.812 0-1.07-.742-1.805-1.808-1.805zm.852.719h.982c.739 0 1.161.396 1.161 1.089 0 .692-.422 1.092-1.164 1.092h-.979zm-3.154.3c-.45.01-.83.28-1.05.28-.235 0-.593-.264-.981-.257a1.446 1.446 0 0 0-1.23.747c-.527.908-.139 2.255.374 2.995.249.366.549.769.944.754.373-.014.52-.242.973-.242.454 0 .586.242.98.235.41-.007.667-.366.915-.733.286-.417.403-.82.41-.841-.007-.008-.79-.308-.797-1.209-.008-.754.615-1.113.644-1.135-.352-.52-.9-.578-1.09-.593a1.123 1.123 0 0 0-.092-.002zm8.204.397c-.99 0-1.606.533-1.652 1.256h.777c.072-.358.369-.586.845-.586.502 0 .803.266.803.711v.309l-1.097.064c-.951.054-1.488.484-1.488 1.184 0 .72.548 1.207 1.332 1.207.526 0 1.032-.281 1.264-.727h.019v.659h.788v-2.76c0-.803-.62-1.317-1.591-1.317zm1.94.072l1.446 4.009c0 .003-.073.24-.073.247-.125.41-.33.571-.711.571-.069 0-.206 0-.267-.015v.666c.06.011.267.019.335.019.83 0 1.226-.312 1.568-1.283l1.5-4.214h-.868l-1.012 3.259h-.015l-1.013-3.26zm-1.167 2.189v.316c0 .521-.45.917-1.024.917-.442 0-.731-.228-.731-.579 0-.342.278-.56.769-.593z"/></symbol>
+    <symbol id="i-pay-googlepay" viewBox="0 0 24 24" fill="currentColor"><path d="M3.963 7.235A3.963 3.963 0 00.422 9.419a3.963 3.963 0 000 3.559 3.963 3.963 0 003.541 2.184c1.07 0 1.97-.352 2.627-.957.748-.69 1.18-1.71 1.18-2.916a4.722 4.722 0 00-.07-.806H3.964v1.526h2.14a1.835 1.835 0 01-.79 1.205c-.356.241-.814.379-1.35.379-1.034 0-1.911-.697-2.225-1.636a2.375 2.375 0 010-1.517c.314-.94 1.191-1.636 2.225-1.636a2.152 2.152 0 011.52.594l1.132-1.13a3.808 3.808 0 00-2.652-1.033zm6.501.55v6.9h.886V11.89h1.465c.603 0 1.11-.196 1.522-.588a1.911 1.911 0 00.635-1.464 1.92 1.92 0 00-.635-1.456 2.125 2.125 0 00-1.522-.598zm2.427.85a1.156 1.156 0 01.823.365 1.176 1.176 0 010 1.686 1.171 1.171 0 01-.877.357H11.35V8.635h1.487a1.156 1.156 0 01.054 0zm4.124 1.175c-.842 0-1.477.308-1.907.925l.781.491c.288-.417.68-.626 1.175-.626a1.255 1.255 0 01.856.323 1.009 1.009 0 01.366.785v.202c-.34-.193-.774-.289-1.3-.289-.617 0-1.11.145-1.479.434-.37.288-.554.677-.554 1.165a1.476 1.476 0 00.525 1.156c.35.308.785.463 1.305.463.61 0 1.098-.27 1.465-.81h.038v.655h.848v-2.909c0-.61-.19-1.09-.568-1.44-.38-.35-.896-.525-1.551-.525zm2.263.154l1.946 4.422-1.098 2.38h.915L24 9.963h-.965l-1.368 3.391h-.02l-1.406-3.39zm-2.146 2.368c.494 0 .88.11 1.156.33 0 .372-.147.696-.44.973a1.413 1.413 0 01-.997.414 1.081 1.081 0 01-.69-.232.708.708 0 01-.293-.578c0-.257.12-.47.363-.647.24-.173.54-.26.9-.26Z"/></symbol>
+</defs>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement bar -->
+<div class="announcement" role="region" aria-label="Store announcements">
+  <div class="container announcement__inner">
+    <a class="announcement__promo" href="https://www.americanframe.com/shippingdetails">
+      <strong>Black Friday + Cyber Monday</strong>
+      <span class="announcement__divider" aria-hidden="true"></span>
+      <span>FREE Shipping $99+*</span>
+    </a>
+    <ul class="announcement__links">
+      <li><a href="https://www.americanframe.com/pictureframeblog">Blog</a></li>
+      <li><a href="https://www.americanframe.com/contact-us">Contact Us</a></li>
+      <li><a href="tel:+18005370944"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>(800) 537-0944</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Site header -->
+<header class="site-header" data-header>
+  <div class="container site-header__bar">
+    <button class="icon-btn site-header__menu-btn" type="button" data-drawer-open aria-controls="mobile-nav" aria-haspopup="dialog" aria-expanded="false">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg><span class="sr-only">Open menu</span>
+    </button>
+
+    <a class="site-header__logo" href="index.html" aria-label="American Frame – Home">
+      <img src="assets/images/brand/af-logo-2x.png" alt="American Frame – Here for the Art" width="340" height="84">
+    </a>
+
+    <nav class="primary-nav" aria-label="Main">
+      <ul class="primary-nav__list">
+                <li class="primary-nav__item has-mega" data-mega>
+          <a class="primary-nav__link" href="category.html">
+            Picture Frames                      </a>
+                    <button class="primary-nav__toggle" type="button" aria-expanded="false" aria-controls="mega-0">
+            <svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg><span class="sr-only">Picture Frames menu</span>
+          </button>
+                    <div class="mega" id="mega-0">
+                        <div class="container mega__inner mega__inner--f1">
+              <div class="mega__columns">
+                                <div class="mega__col mega__col--tiles">
+                  <a class="mega__title" href="category.html">Shop Custom Frames</a>
+                  <ul class="mega__links mega__tiles">
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/products/206_7angle.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Custom Wood Frames</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/products/s21_7angle.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Custom Metal Frames</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/products/hwe501wye_7.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Hardwoods ELITE</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/products/hwe875asb_7.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Custom Canvas Frames</span>
+                      </a>
+                    </li>
+                                      </ul>
+                </div>
+                                <div class="mega__col">
+                  <a class="mega__title" href="category.html">Ready When You Are</a>
+                  <ul class="mega__links">
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">QuickShip Frames</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">New &amp; Trending</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Gallery Walls</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Gift Cards</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Sale</span>
+                      </a>
+                    </li>
+                                      </ul>
+                </div>
+                              </div>
+                            <a class="mega__feature" href="category.html">
+                <span class="mega__feature-media"><img src="assets/images/home/2026_ELITE_Holiday_Slider_-_Mobile_2.jpg" alt="Black-and-white Eiffel Tower photograph in a Hardwoods ELITE frame with a black front and natural wood sides." loading="lazy" decoding="async"></span>
+                <span class="mega__feature-body">
+                  <span class="eyebrow">Hardwoods ELITE</span>
+                  <span class="mega__feature-title">Showcase Your Taste.</span>
+                  <span class="link-arrow">Explore Elite <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></span>
+                </span>
+              </a>
+                          </div>
+            <div class="mega__bar">
+              <div class="container mega__bar-inner">
+                <a class="mega__all" href="category.html">Shop All Picture Frames <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></a>
+                <p class="mega__help">
+                  Need help choosing? <a href="tel:+18005370944"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>(800) 537-0944</a>
+                </p>
+              </div>
+            </div>
+          </div>
+                            </li>
+                <li class="primary-nav__item has-mega has-dropdown" data-mega>
+          <a class="primary-nav__link" href="category.html">
+            Printing                      </a>
+                    <button class="primary-nav__toggle" type="button" aria-expanded="false" aria-controls="mega-1">
+            <svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg><span class="sr-only">Printing menu</span>
+          </button>
+                    <div class="mega mega--dropdown" id="mega-1">
+            <ul class="mega__links">
+                            <li><a href="category.html"><span class="mega__link-label">Print &amp; Frame</span></a></li>
+                            <li><a href="category.html"><span class="mega__link-label">Print Only</span></a></li>
+                            <li><a href="category.html"><span class="mega__link-label">Resources</span></a></li>
+                            <li><a href="category.html"><span class="mega__link-label">FAQ - Printing</span></a></li>
+                          </ul>
+          </div>
+                            </li>
+                <li class="primary-nav__item" >
+          <a class="primary-nav__link" href="category.html">
+            DesignStudio            <span class="badge">New</span>          </a>
+                  </li>
+                <li class="primary-nav__item has-mega" data-mega>
+          <a class="primary-nav__link" href="category.html">
+            Accessories                      </a>
+                    <button class="primary-nav__toggle" type="button" aria-expanded="false" aria-controls="mega-3">
+            <svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg><span class="sr-only">Accessories menu</span>
+          </button>
+                    <div class="mega" id="mega-3">
+                        <div class="container mega__inner mega__inner--f1">
+              <div class="mega__columns">
+                                <div class="mega__col mega__col--tiles mega__col--photos">
+                  <a class="mega__title" href="category.html">Shop Accessories</a>
+                  <ul class="mega__links mega__tiles">
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/categories/acrylic.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Acrylic</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/categories/mat-board.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Mat Board</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/categories/mounting-board.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Mounting Board</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/categories/hardware.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Hardware</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/categories/picture-frame-spacers.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Spacers</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/categories/protection.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Protection</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/categories/art-show-kits.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Art Show Kits</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                        <span class="mega__tile-media"><img src="assets/images/categories/American_Frame_Gift_Card_2_250ppi_.jpg" alt="" width="560" height="560" loading="lazy" decoding="async"></span>                        <span class="mega__link-label">Gift Cards</span>
+                      </a>
+                    </li>
+                                      </ul>
+                </div>
+                                <div class="mega__col">
+                  <a class="mega__title" href="category.html">Popular</a>
+                  <ul class="mega__links">
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Custom Cut Acrylic</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Pre Cut Acrylic</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Mat Color</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Mat Type</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Mat Thickness</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Pre Cut Mat Board</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Sample Packs</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Fitting and Cleaning Tools</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Mounting &amp; Adhesives</span>
+                      </a>
+                    </li>
+                                      </ul>
+                </div>
+                              </div>
+                            <a class="mega__feature" href="category.html">
+                <span class="mega__feature-media"><img src="assets/images/categories/mat-board.jpg" alt="Fan of mat board samples in warm neutral colors." loading="lazy" decoding="async"></span>
+                <span class="mega__feature-body">
+                  <span class="eyebrow">Mat Board</span>
+                  <span class="mega__feature-title">The visual transition from art to frame.</span>
+                  <span class="link-arrow">Shop Mat Board <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></span>
+                </span>
+              </a>
+                          </div>
+            <div class="mega__bar">
+              <div class="container mega__bar-inner">
+                <a class="mega__all" href="category.html">Shop All Accessories <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></a>
+                <p class="mega__help">
+                  Need help choosing? <a href="tel:+18005370944"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>(800) 537-0944</a>
+                </p>
+              </div>
+            </div>
+          </div>
+                            </li>
+                <li class="primary-nav__item has-mega" data-mega>
+          <a class="primary-nav__link" href="category.html">
+            Resources                      </a>
+                    <button class="primary-nav__toggle" type="button" aria-expanded="false" aria-controls="mega-4">
+            <svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg><span class="sr-only">Resources menu</span>
+          </button>
+                    <div class="mega" id="mega-4">
+                        <div class="container mega__inner mega__inner--f1">
+              <div class="mega__columns">
+                                <div class="mega__col">
+                  <a class="mega__title" href="category.html">Services</a>
+                  <ul class="mega__links">
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Pro Services</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Send in your Art</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Art Reproduction</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Museum Services</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">DesignStudio™ <span class="badge">New</span></span>
+                      </a>
+                    </li>
+                                      </ul>
+                </div>
+                                <div class="mega__col">
+                  <a class="mega__title" href="category.html">How-To</a>
+                  <ul class="mega__links">
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Frame Assembly Instructions</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Glossary of Terms</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Video Library</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Measuring Art</span>
+                      </a>
+                    </li>
+                                        <li>
+                      <a href="category.html">
+                                                <span class="mega__link-label">Blog</span>
+                      </a>
+                    </li>
+                                      </ul>
+                </div>
+                              </div>
+                            <a class="mega__feature" href="category.html">
+                <span class="mega__feature-media"><img src="assets/images/home/November_2026_Featured_Artist_Logan_Cox_Blog.jpg" alt="Framed black-and-white photograph by featured artist Logan Cox." loading="lazy" decoding="async"></span>
+                <span class="mega__feature-body">
+                  <span class="eyebrow">Featured Artist</span>
+                  <span class="mega__feature-title">Photographer Logan Cox</span>
+                  <span class="link-arrow">Read the Story <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></span>
+                </span>
+              </a>
+                          </div>
+            <div class="mega__bar">
+              <div class="container mega__bar-inner">
+                <a class="mega__all" href="category.html">Shop All Resources <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></a>
+                <p class="mega__help">
+                  Need help choosing? <a href="tel:+18005370944"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>(800) 537-0944</a>
+                </p>
+              </div>
+            </div>
+          </div>
+                            </li>
+                <li class="primary-nav__item is-highlight" >
+          <a class="primary-nav__link" href="category.html">
+            Sale                      </a>
+                  </li>
+              </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" type="button" data-search-toggle aria-controls="header-search" aria-expanded="false">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg><span class="sr-only">Search</span>
+      </button>
+      <div class="account-menu" data-account-menu>
+        <a class="icon-btn site-header__account" href="https://www.americanframe.com/customer/account/" aria-haspopup="true" aria-expanded="false" aria-controls="account-dropdown" data-account-toggle>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-user"></use></svg><span class="sr-only">My Account</span>
+        </a>
+        <div class="account-dropdown" id="account-dropdown" data-account-dropdown>
+          <p class="account-dropdown__title">Welcome to American Frame</p>
+          <p class="account-dropdown__text">Sign in to track orders, reorder and save your designs.</p>
+          <a class="btn btn--primary account-dropdown__btn" href="https://www.americanframe.com/customer/account/login/">Sign In</a>
+          <a class="btn btn--secondary account-dropdown__btn" href="https://www.americanframe.com/customer/account/create/">Create an Account</a>
+          <ul class="account-dropdown__links">
+            <li><a href="https://www.americanframe.com/sales/guest/form"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-truck"></use></svg>Check Order Status</a></li>
+            <li><a href="https://www.americanframe.com/customer/account/forgotpassword/"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-user"></use></svg>Forgot Password</a></li>
+          </ul>
+        </div>
+      </div>
+      <a class="icon-btn site-header__cart" href="cart.html" data-drawer-open aria-controls="minicart" aria-haspopup="dialog" aria-expanded="false">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"></use></svg>        <span class="cart-count" data-cart-count aria-hidden="true">0</span>
+        <span class="sr-only">My Cart, <span data-cart-count-label>0</span> items</span>
+      </a>
+    </div>
+  </div>
+
+  <span class="scroll-progress" aria-hidden="true" data-scroll-progress></span>
+
+  <!-- Search panel -->
+  <div class="header-search" id="header-search" hidden>
+    <div class="container header-search__inner">
+            <form class="search-form" action="https://www.americanframe.com/catalogsearch/result/" method="get" role="search"
+            data-live-search="{&quot;endpoint&quot;:&quot;https://catalog-service.adobe.io/graphql&quot;,&quot;environment_id&quot;:&quot;86a736f3-0561-4abb-9f20-9e816016e79a&quot;,&quot;website_code&quot;:&quot;base&quot;,&quot;store_code&quot;:&quot;main_website_store&quot;,&quot;store_view&quot;:&quot;default&quot;,&quot;customer_group&quot;:&quot;b6589fc6ab0dc82cf12099d1c2d40ab994e8410c&quot;,&quot;page_size&quot;:8,&quot;min_length&quot;:3}">
+        <label class="sr-only" for="header-search-input">Search entire store</label>
+        <input class="search-form__input" id="header-search-input" type="search" name="q" placeholder="Search frames, mats, acrylic, printing…" autocomplete="off" required
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-suggest">
+        <button class="search-form__close" type="button" data-search-close><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg><span class="sr-only">Close search</span></button>
+        <button class="search-form__submit" type="submit"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg><span class="sr-only">Search</span></button>
+      </form>
+      <!-- Search-as-you-type results (filled by main.js) -->
+      <div class="search-suggest" id="search-suggest" hidden data-search-suggest>
+        <ul class="search-suggest__list" role="listbox" aria-label="Product suggestions" data-search-results></ul>
+        <p class="search-suggest__empty" data-search-empty hidden></p>
+        <a class="search-suggest__all" href="https://www.americanframe.com/catalogsearch/result/" data-search-all>View all</a>
+      </div>
+          </div>
+  </div>
+</header>
+
+<!-- Mobile navigation drawer -->
+<div class="drawer" id="mobile-nav" data-drawer aria-hidden="true">
+  <div class="drawer__overlay" data-drawer-close></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Main menu">
+    <div class="drawer__head">
+      <img src="assets/images/brand/af-logo-2x.png" alt="American Frame" width="340" height="84" class="drawer__logo">
+      <button class="icon-btn" type="button" data-drawer-close><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg><span class="sr-only">Close menu</span></button>
+    </div>
+
+    <form class="search-form search-form--drawer" action="https://www.americanframe.com/catalogsearch/result/" method="get" role="search">
+      <label class="sr-only" for="drawer-search-input">Search entire store</label>
+      <svg class="icon search-form__icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>      <input class="search-form__input" id="drawer-search-input" type="search" name="q" placeholder="Search the store" required>
+    </form>
+
+    <nav class="drawer__nav" aria-label="Mobile">
+      <ul>
+                <li class="drawer__item">
+                    <details class="drawer__group">
+            <summary>Picture Frames<svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+            <div class="drawer__sub">
+              <a class="drawer__all" href="category.html">Shop all Picture Frames</a>
+                            <p class="drawer__sub-title"><a href="category.html">Shop Custom Frames</a></p>
+              <ul>
+                                <li><a href="category.html">Custom Wood Frames</a></li>
+                                <li><a href="category.html">Custom Metal Frames</a></li>
+                                <li><a href="category.html">Hardwoods ELITE</a></li>
+                                <li><a href="category.html">Custom Canvas Frames</a></li>
+                              </ul>
+                            <p class="drawer__sub-title"><a href="category.html">Ready When You Are</a></p>
+              <ul>
+                                <li><a href="category.html">QuickShip Frames</a></li>
+                                <li><a href="category.html">New &amp; Trending</a></li>
+                                <li><a href="category.html">Gallery Walls</a></li>
+                                <li><a href="category.html">Gift Cards</a></li>
+                                <li><a href="category.html">Sale</a></li>
+                              </ul>
+                          </div>
+          </details>
+                  </li>
+                <li class="drawer__item">
+                    <details class="drawer__group">
+            <summary>Printing<svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+            <div class="drawer__sub">
+              <a class="drawer__all" href="category.html">Shop all Printing</a>
+                            <p class="drawer__sub-title"><a href="category.html">Printing</a></p>
+              <ul>
+                                <li><a href="category.html">Print &amp; Frame</a></li>
+                                <li><a href="category.html">Print Only</a></li>
+                                <li><a href="category.html">Resources</a></li>
+                                <li><a href="category.html">FAQ - Printing</a></li>
+                              </ul>
+                          </div>
+          </details>
+                  </li>
+                <li class="drawer__item">
+                    <a class="drawer__link" href="category.html">DesignStudio <span class="badge">New</span></a>
+                  </li>
+                <li class="drawer__item">
+                    <details class="drawer__group">
+            <summary>Accessories<svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+            <div class="drawer__sub">
+              <a class="drawer__all" href="category.html">Shop all Accessories</a>
+                            <p class="drawer__sub-title"><a href="category.html">Shop Accessories</a></p>
+              <ul>
+                                <li><a href="category.html">Acrylic</a></li>
+                                <li><a href="category.html">Mat Board</a></li>
+                                <li><a href="category.html">Mounting Board</a></li>
+                                <li><a href="category.html">Hardware</a></li>
+                                <li><a href="category.html">Spacers</a></li>
+                                <li><a href="category.html">Protection</a></li>
+                                <li><a href="category.html">Art Show Kits</a></li>
+                                <li><a href="category.html">Gift Cards</a></li>
+                              </ul>
+                            <p class="drawer__sub-title"><a href="category.html">Popular</a></p>
+              <ul>
+                                <li><a href="category.html">Custom Cut Acrylic</a></li>
+                                <li><a href="category.html">Pre Cut Acrylic</a></li>
+                                <li><a href="category.html">Mat Color</a></li>
+                                <li><a href="category.html">Mat Type</a></li>
+                                <li><a href="category.html">Mat Thickness</a></li>
+                                <li><a href="category.html">Pre Cut Mat Board</a></li>
+                                <li><a href="category.html">Sample Packs</a></li>
+                                <li><a href="category.html">Fitting and Cleaning Tools</a></li>
+                                <li><a href="category.html">Mounting &amp; Adhesives</a></li>
+                              </ul>
+                          </div>
+          </details>
+                  </li>
+                <li class="drawer__item">
+                    <details class="drawer__group">
+            <summary>Resources<svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+            <div class="drawer__sub">
+              <a class="drawer__all" href="category.html">Shop all Resources</a>
+                            <p class="drawer__sub-title"><a href="category.html">Services</a></p>
+              <ul>
+                                <li><a href="category.html">Pro Services</a></li>
+                                <li><a href="category.html">Send in your Art</a></li>
+                                <li><a href="category.html">Art Reproduction</a></li>
+                                <li><a href="category.html">Museum Services</a></li>
+                                <li><a href="category.html">DesignStudio™</a></li>
+                              </ul>
+                            <p class="drawer__sub-title"><a href="category.html">How-To</a></p>
+              <ul>
+                                <li><a href="category.html">Frame Assembly Instructions</a></li>
+                                <li><a href="category.html">Glossary of Terms</a></li>
+                                <li><a href="category.html">Video Library</a></li>
+                                <li><a href="category.html">Measuring Art</a></li>
+                                <li><a href="category.html">Blog</a></li>
+                              </ul>
+                          </div>
+          </details>
+                  </li>
+                <li class="drawer__item is-highlight">
+                    <a class="drawer__link" href="category.html">Sale</a>
+                  </li>
+              </ul>
+    </nav>
+
+    <ul class="drawer__utility">
+      <li><a href="https://www.americanframe.com/customer/account/"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-user"></use></svg>My Account</a></li>
+      <li><a href="https://www.americanframe.com/sales/guest/form"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-truck"></use></svg>Check Order Status</a></li>
+      <li><a href="https://www.americanframe.com/contact-us"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>Contact Us</a></li>
+      <li><a href="tel:+18005370944"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>(800) 537-0944</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Mini cart drawer -->
+<div class="drawer drawer--right minicart" id="minicart" data-drawer data-minicart aria-hidden="true"
+     data-free-shipping="99">
+  <div class="drawer__overlay" data-drawer-close></div>
+  <div class="drawer__panel minicart__panel" role="dialog" aria-modal="true" aria-labelledby="minicart-title">
+    <div class="minicart__head">
+      <h2 class="minicart__title" id="minicart-title">Your Cart <span class="minicart__count" data-minicart-count>(0)</span></h2>
+      <button class="icon-btn" type="button" data-drawer-close><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg><span class="sr-only">Close cart</span></button>
+    </div>
+
+    <div class="minicart__shipping" data-minicart-shipping hidden>
+      <p class="minicart__shipping-text" data-minicart-shipping-text></p>
+      <div class="minicart__progress" role="progressbar" aria-label="Progress toward free shipping" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-minicart-progress>
+        <span class="minicart__progress-bar" data-minicart-progress-bar></span>
+      </div>
+    </div>
+
+    <div class="minicart__body">
+      <ul class="minicart__items" data-minicart-items aria-label="Items in your cart"></ul>
+
+      <div class="minicart__empty" data-minicart-empty>
+        <span class="minicart__empty-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"></use></svg></span>
+        <p class="minicart__empty-title">Your cart is empty</p>
+        <p class="minicart__empty-text">Find the right frame for your art, cut to size and made in the USA.</p>
+        <a class="btn btn--primary" href="https://www.americanframe.com/picture-frames">Shop Picture Frames</a>
+      </div>
+    </div>
+
+    <div class="minicart__foot" data-minicart-foot hidden>
+      <div class="minicart__subtotal"><span>Subtotal</span><strong data-minicart-subtotal>$0.00</strong></div>
+      <p class="minicart__note">Shipping and taxes calculated at checkout.</p>
+      <a class="btn btn--primary minicart__checkout" href="checkout.html"><span>Checkout</span> <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></a>
+      <a class="btn btn--secondary minicart__viewcart" href="cart.html"><span>View Cart</span> <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></a>
+    </div>
+
+    <p class="sr-only" role="status" aria-live="polite" data-minicart-status></p>
+  </div>
+
+  <template id="minicart-item-template">
+    <li class="minicart-item">
+      <a class="minicart-item__media" data-field="link" tabindex="-1" aria-hidden="true"><img data-field="image" alt="" width="120" height="120" loading="lazy"></a>
+      <div class="minicart-item__body">
+        <a class="minicart-item__name" data-field="name"></a>
+        <dl class="item-options" data-field="options"></dl>
+        <details class="minicart-parts" data-field="partsbox">
+          <summary><span>See details</span><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+          <dl class="child-items" data-field="parts"></dl>
+        </details>
+        <div class="minicart-item__actions">
+          <div class="qty" role="group" data-field="qty-group">
+            <button class="qty__btn" type="button" data-action="dec"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span class="sr-only">Decrease quantity</span></button>
+            <input class="qty__input" type="number" min="1" max="99" inputmode="numeric" data-field="qty">
+            <button class="qty__btn" type="button" data-action="inc"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg><span class="sr-only">Increase quantity</span></button>
+          </div>
+          <span class="minicart-item__price" data-field="price"></span>
+        </div>
+        <div class="minicart-item__links">
+          <a class="minicart-item__link" data-field="edit">Edit</a>
+          <button class="minicart-item__link" type="button" data-action="remove">Remove</button>
+        </div>
+      </div>
+    </li>
+  </template>
+</div>
+<script type="application/json" id="minicart-demo" data-when-query="minicart=demo">[{"url":"https://www.americanframe.com/11x14-deep-natural-walnut-with-groove-frame-kit","image":"assets/images/products/rb51490_11x14_front.jpg","id":"rb51490-11x14","qty":1,"price":79.42,"name":"11x14 Deep Natural Walnut with Groove Frame Kit","options":[{"label":"Size","value":"11x14"},{"label":"Collection","value":"QuickShip"}]},{"url":"https://www.americanframe.com/11x14-matte-white-gallery-frame-kit","image":"assets/images/products/l1192_11x14.jpg","id":"l1192-11x14","qty":1,"price":41.52,"name":"11x14 Matte White Gallery Frame Kit","options":[{"label":"Size","value":"11x14"},{"label":"Collection","value":"QuickShip"}]},{"url":"https://www.americanframe.com/sophisticate-ii-city-grey-maple-wood-picture-frame","image":"assets/images/cart/my-custom-design.jpg","id":"my-custom-design","qty":1,"price":170.99,"name":"My Custom Design","options":[{"label":"Service","value":"DIY Custom Frame"},{"label":"Art Dimensions","value":"5\" x 5\""}],"components":[{"name":"HWE584MCG - Sophisticate II City Grey Maple Wood Picture Frame","price":144.98,"rows":[["Dimensions","10 3/4\" x 10 3/4\""]]},{"name":"900-4 - Peterboro Museum White Mat Board","price":10.7,"rows":[["Dimensions","10 3/4\" x 10 3/4\""],["Borders","Top: 3\", Sides: 3\", Bottom: 3\""]]},{"name":"AAS - Standard Picture Framing Acrylic","price":8.93,"rows":[["Dimensions","10 3/4\" x 10 3/4\""]]},{"name":"MTBA - Archival Mounting Board","price":6.38,"rows":[["Dimensions","10 3/4\" x 10 3/4\""]]}]}]</script>
+<main id="main" class="cart-page" data-cart-page data-threshold="99">
+
+  <section class="cart-head">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Shopping Cart</li></ol></nav>
+    <h1 class="section-title cart-head__title">Shopping Cart <span class="cart-head__count" data-cart-count></span></h1>
+    <p class="cart-notice" role="status" data-cart-notice hidden><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Product was successfully added to the cart.</span></p>
+  </section>
+
+  <section class="cart-body" aria-label="Cart">
+    <div class="cart-lines">
+      <div class="cart-table__head" aria-hidden="true">
+        <span>Item</span><span>Price</span><span>Qty</span><span>Amount</span>
+      </div>
+      <ul class="cart-list" data-cart-list></ul>
+
+      <div class="cart-empty" data-cart-empty hidden>
+        <span class="minicart__empty-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"></use></svg></span>
+        <p class="cart-empty__title">Your cart is empty</p>
+        <p class="cart-empty__text">Find the right frame for your art, cut to size and made in the USA.</p>
+        <a class="btn btn--primary" href="https://www.americanframe.com/picture-frames">Shop Picture Frames <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+
+      <div class="cart-extras" data-cart-extras>
+        <form class="cart-code" action="https://www.americanframe.com/checkout/cart/" method="get">
+          <label class="cart-code__label" for="coupon">Apply Discount Code</label>
+          <div class="cart-code__row">
+            <input id="coupon" type="text" name="coupon_code" placeholder="Enter discount code" autocomplete="off">
+            <button class="btn btn--primary btn--sm" type="submit">Apply</button>
+          </div>
+        </form>
+        <form class="cart-code" action="https://www.americanframe.com/checkout/cart/" method="get">
+          <label class="cart-code__label" for="giftcard">Gift Cards</label>
+          <div class="cart-code__row">
+            <input id="giftcard" type="text" name="giftcard_code" placeholder="Enter gift card code" autocomplete="off">
+            <button class="btn btn--primary btn--sm" type="submit">Apply</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <aside class="cart-summary" aria-labelledby="summary-title">
+      <h2 class="cart-summary__title" id="summary-title">Summary</h2>
+      <div class="cart-summary__ship" data-cart-ship>
+        <p data-cart-ship-text></p>
+        <div class="cart-summary__progress"><span data-cart-ship-bar></span></div>
+      </div>
+      <dl class="cart-summary__rows">
+        <div><dt>Subtotal</dt><dd data-cart-subtotal>$0.00</dd></div>
+        <div><dt>Shipping</dt><dd>Calculated at checkout</dd></div>
+        <div><dt>Tax</dt><dd>Calculated at checkout</dd></div>
+      </dl>
+      <details class="cart-extra cart-extra--plain">
+        <summary>Estimate Shipping and Tax <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+        <p class="cart-summary__note">Enter your destination at checkout to get a shipping estimate.</p>
+      </details>
+      <div class="cart-summary__total"><span>Order Total</span><strong data-cart-total>$0.00</strong></div>
+      <p class="cart-summary__note"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-truck"></use></svg>Most orders ship in 3-4 business days</p>
+      <a class="btn btn--primary cart-summary__checkout" href="checkout.html" data-cart-checkout><span>Proceed to Checkout</span> <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></a>
+      <ul class="payments cart-summary__pay" aria-label="We accept">
+                <li class="payments__item" title="Visa"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-visa"></use></svg><span class="sr-only">Visa</span></li>
+                <li class="payments__item" title="Mastercard"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-mastercard"></use></svg><span class="sr-only">Mastercard</span></li>
+                <li class="payments__item" title="American Express"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-amex"></use></svg><span class="sr-only">American Express</span></li>
+                <li class="payments__item" title="Discover"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-discover"></use></svg><span class="sr-only">Discover</span></li>
+                <li class="payments__item" title="PayPal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-paypal"></use></svg><span class="sr-only">PayPal</span></li>
+                <li class="payments__item" title="Apple Pay"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-applepay"></use></svg><span class="sr-only">Apple Pay</span></li>
+                <li class="payments__item" title="Google Pay"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-googlepay"></use></svg><span class="sr-only">Google Pay</span></li>
+              </ul>
+    </aside>
+  </section>
+
+  <!-- More choices (accessories the live cart recommends) -->
+  <section class="cart-more" aria-labelledby="more-title">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">Finish the Job</p>
+        <h2 class="section-title" id="more-title">More choices</h2>
+      </div>
+    </header>
+    <ul class="plp-grid cart-more__grid">
+            <li class="pcard">
+        <a class="pcard__media" href="product.html" tabindex="-1" aria-hidden="true"><img src="assets/images/cart/fl533-15.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></a>
+        <div class="pcard__body">
+          <a class="pcard__name" href="product.html">Linen Hinge Tape Strip</a>
+                    <a class="pcard__rating" href="product.html#yotpo-reviews"><span class="stars" role="img" aria-label="Rated 5.0 out of 5"><span class="stars__base"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span><span class="stars__fill" style="width:100%"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span></span><span>5.0 (2)</span></a>
+                    <span class="pcard__price">$1.00</span>
+        </div>
+        <div class="pcard__actions">
+          <button class="btn btn--primary btn--sm pcard__btn" type="button" data-add-to-cart data-stay
+                  data-product='{&quot;id&quot;:&quot;4065&quot;,&quot;name&quot;:&quot;Linen Hinge Tape Strip&quot;,&quot;url&quot;:&quot;product.html&quot;,&quot;image&quot;:&quot;assets/images/cart/fl533-15.jpg&quot;,&quot;price&quot;:1,&quot;options&quot;:[]}'>
+            <span>Add to Cart</span> <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>          </button>
+        </div>
+      </li>
+            <li class="pcard">
+        <a class="pcard__media" href="product.html" tabindex="-1" aria-hidden="true"><img src="assets/images/cart/fl533-1055.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></a>
+        <div class="pcard__body">
+          <a class="pcard__name" href="product.html">Self-Adhesive Linen Hinge Tape</a>
+                    <a class="pcard__rating" href="product.html#yotpo-reviews"><span class="stars" role="img" aria-label="Rated 4.4 out of 5"><span class="stars__base"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span><span class="stars__fill" style="width:88%"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span></span><span>4.4 (11)</span></a>
+                    <span class="pcard__price">$34.15</span>
+        </div>
+        <div class="pcard__actions">
+          <button class="btn btn--primary btn--sm pcard__btn" type="button" data-add-to-cart data-stay
+                  data-product='{&quot;id&quot;:&quot;4068&quot;,&quot;name&quot;:&quot;Self-Adhesive Linen Hinge Tape&quot;,&quot;url&quot;:&quot;product.html&quot;,&quot;image&quot;:&quot;assets/images/cart/fl533-1055.jpg&quot;,&quot;price&quot;:34.15,&quot;options&quot;:[]}'>
+            <span>Add to Cart</span> <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>          </button>
+        </div>
+      </li>
+            <li class="pcard">
+        <a class="pcard__media" href="product.html" tabindex="-1" aria-hidden="true"><img src="assets/images/cart/f3060.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></a>
+        <div class="pcard__body">
+          <a class="pcard__name" href="product.html">Fletcher SpringMate Spring Clip Tool</a>
+                    <a class="pcard__rating" href="product.html#yotpo-reviews"><span class="stars" role="img" aria-label="Rated 4.4 out of 5"><span class="stars__base"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span><span class="stars__fill" style="width:88%"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span></span><span>4.4 (8)</span></a>
+                    <span class="pcard__price">$26.00</span>
+        </div>
+        <div class="pcard__actions">
+          <button class="btn btn--primary btn--sm pcard__btn" type="button" data-add-to-cart data-stay
+                  data-product='{&quot;id&quot;:&quot;4035&quot;,&quot;name&quot;:&quot;Fletcher SpringMate Spring Clip Tool&quot;,&quot;url&quot;:&quot;product.html&quot;,&quot;image&quot;:&quot;assets/images/cart/f3060.jpg&quot;,&quot;price&quot;:26,&quot;options&quot;:[]}'>
+            <span>Add to Cart</span> <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>          </button>
+        </div>
+      </li>
+            <li class="pcard">
+        <a class="pcard__media" href="product.html" tabindex="-1" aria-hidden="true"><img src="assets/images/cart/f2110.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></a>
+        <div class="pcard__body">
+          <a class="pcard__name" href="product.html">Acrylic Plexi-Glass Cleaning Kit</a>
+                    <a class="pcard__rating" href="product.html#yotpo-reviews"><span class="stars" role="img" aria-label="Rated 4.7 out of 5"><span class="stars__base"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span><span class="stars__fill" style="width:94%"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span></span><span>4.7 (9)</span></a>
+                    <span class="pcard__price">$17.25</span>
+        </div>
+        <div class="pcard__actions">
+          <button class="btn btn--primary btn--sm pcard__btn" type="button" data-add-to-cart data-stay
+                  data-product='{&quot;id&quot;:&quot;4011&quot;,&quot;name&quot;:&quot;Acrylic Plexi-Glass Cleaning Kit&quot;,&quot;url&quot;:&quot;product.html&quot;,&quot;image&quot;:&quot;assets/images/cart/f2110.jpg&quot;,&quot;price&quot;:17.25,&quot;options&quot;:[]}'>
+            <span>Add to Cart</span> <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>          </button>
+        </div>
+      </li>
+            <li class="pcard">
+        <a class="pcard__media" href="product.html" tabindex="-1" aria-hidden="true"><img src="assets/images/cart/f2010.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></a>
+        <div class="pcard__body">
+          <a class="pcard__name" href="product.html">Mat Board Eraser</a>
+                    <a class="pcard__rating" href="product.html#yotpo-reviews"><span class="stars" role="img" aria-label="Rated 5.0 out of 5"><span class="stars__base"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span><span class="stars__fill" style="width:100%"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg></span></span><span>5.0 (1)</span></a>
+                    <span class="pcard__price">$1.85</span>
+        </div>
+        <div class="pcard__actions">
+          <button class="btn btn--primary btn--sm pcard__btn" type="button" data-add-to-cart data-stay
+                  data-product='{&quot;id&quot;:&quot;3987&quot;,&quot;name&quot;:&quot;Mat Board Eraser&quot;,&quot;url&quot;:&quot;product.html&quot;,&quot;image&quot;:&quot;assets/images/cart/f2010.jpg&quot;,&quot;price&quot;:1.85,&quot;options&quot;:[]}'>
+            <span>Add to Cart</span> <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>          </button>
+        </div>
+      </li>
+          </ul>
+  </section>
+
+    <script type="application/json" id="cart-seed">[{"id":"design-2","name":"Design 2","url":"https://www.americanframe.com/designstudio","image":"assets/images/cart/design-2.jpg","price":136.46,"qty":1,"options":[{"label":"Service","value":"Print & Frame"},{"label":"Art Dimensions","value":"10\" x 15\""}],"components":[{"name":"Frame and Mount My Print","price":20.53,"rows":[]},{"name":"DPPM230 - Moab Lasal Photo Matte (230 gsm) Digital Paper","price":18.21,"rows":[["Dimensions","10\" x 15\""]]},{"name":"RC21 - Matte Black Nielsen 15 Metal Picture Frame","price":41.27,"rows":[["Dimensions","13 3/4\" x 18 3/4\""]]},{"name":"909-4 - Peterboro Grey Museum Mat Board","price":26.75,"rows":[["Dimensions","13 3/4\" x 18 3/4\""],["Details","Bottom Mat, Rectangle Cut"],["Mat Overlap","1/8\""],["Borders","Top: 2\", Sides: 2\", Bottom: 2\""]]},{"name":"AAS - Standard Picture Framing Acrylic","price":17.45,"rows":[["Dimensions","13 3/4\" x 18 3/4\""]]},{"name":"MTBSM - Kool Tack Standard Drymount Foam","price":12.25,"rows":[["Dimensions","13 3/4\" x 18 3/4\""]]}]},{"id":"my-custom-design","name":"My Custom Design","url":"https://www.americanframe.com/sophisticate-ii-city-grey-maple-wood-picture-frame","image":"assets/images/cart/my-custom-design.jpg","price":170.99,"qty":1,"options":[{"label":"Service","value":"DIY Custom Frame"},{"label":"Art Dimensions","value":"5\" x 5\""}],"components":[{"name":"HWE584MCG - Sophisticate II City Grey Maple Wood Picture Frame","price":144.98,"rows":[["Dimensions","10 3/4\" x 10 3/4\""]]},{"name":"900-4 - Peterboro Museum White Mat Board","price":10.7,"rows":[["Dimensions","10 3/4\" x 10 3/4\""],["Details","Bottom Mat, Rectangle Cut"],["Mat Overlap","1/8\""],["Borders","Top: 3\", Sides: 3\", Bottom: 3\""]]},{"name":"AAS - Standard Picture Framing Acrylic","price":8.93,"rows":[["Dimensions","10 3/4\" x 10 3/4\""]]},{"name":"MTBA - Archival Mounting Board","price":6.38,"rows":[["Dimensions","10 3/4\" x 10 3/4\""]]}]}]</script>
+
+  <template id="cart-line-tpl">
+    <li class="cart-line">
+      <a class="cart-line__media" data-f="link"><img alt="" width="160" height="160" data-f="image"></a>
+      <div class="cart-line__info">
+        <a class="cart-line__name" data-f="name"></a>
+        <dl class="item-options" data-f="opts"></dl>
+        <details class="cart-parts" data-f="partsbox">
+          <summary><span>Design details</span><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+          <dl class="child-items" data-f="parts"></dl>
+        </details>
+        <div class="cart-line__actions">
+          <a class="cart-line__link" data-f="edit">Edit</a>
+          <a class="cart-line__link" data-f="wish">Move to Wishlist</a>
+          <button class="cart-line__link" type="button" data-act="remove">Remove</button>
+        </div>
+      </div>
+      <span class="cart-line__price" data-f="price"></span>
+      <div class="qty cart-line__qty" role="group">
+        <button class="qty__btn" type="button" data-act="dec" aria-label="Decrease quantity"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg></button>
+        <input class="qty__input" type="number" min="1" max="99" inputmode="numeric" data-f="qty">
+        <button class="qty__btn" type="button" data-act="inc" aria-label="Increase quantity"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></button>
+      </div>
+      <span class="cart-line__amount" data-f="amount"></span>
+    </li>
+  </template>
+</main>
+<footer class="site-footer">
+  <div class="container">
+
+    <!-- Statement + newsletter -->
+    <section class="footer-cta" aria-labelledby="newsletter-title">
+      <div class="footer-cta__copy">
+        <p class="footer-cta__kicker">Here for the Art.</p>
+        <h2 class="footer-cta__title" id="newsletter-title">Subscribe and save on your next frame.</h2>
+        <p class="footer-cta__text">Framing ideas, featured artists and the latest offers from American Frame, delivered to your inbox.</p>
+      </div>
+      <form class="newsletter" data-newsletter
+            data-portal="5367928"
+            data-form="0904b30c-088f-4a3f-8d3e-9eb5dd60a299"
+            novalidate>
+        <div class="newsletter__field">
+          <label class="sr-only" for="newsletter-email">Email address</label>
+          <svg class="icon newsletter__icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>          <input id="newsletter-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+          <button class="newsletter__submit" type="submit"><span>Subscribe</span><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg></button>
+        </div>
+        <p class="newsletter__status" role="status" aria-live="polite" data-newsletter-status></p>
+      </form>
+    </section>
+
+    <!-- Brand + link columns -->
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand__logo" aria-label="American Frame – Home">
+          <img src="assets/images/brand/af-logo-2x.png" alt="American Frame – Here for the Art" width="340" height="84" loading="lazy">
+        </a>
+        <p class="footer-brand__text">Custom picture frames, crafted in Ohio since 1973. Veteran-founded. Sister-owned. Family-operated.</p>
+        <ul class="footer-brand__contact">
+          <li><a href="tel:+18005370944"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>(800) 537-0944</a></li>
+          <li><a href="https://www.americanframe.com/contact-us"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>Contact Us</a></li>
+        </ul>
+      </div>
+
+            <details class="footer-col" data-footer-col>
+        <summary class="footer-col__title">Shop<svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+        <ul class="footer-col__links">
+                    <li><a href="https://www.americanframe.com/picture-frames">Picture Frames</a></li>
+                    <li><a href="https://www.americanframe.com/print">Printing</a></li>
+                    <li><a href="https://www.americanframe.com/designstudio">DesignStudio™</a></li>
+                    <li><a href="https://www.americanframe.com/accessories">Accessories</a></li>
+                    <li><a href="https://www.americanframe.com/picture-frames/quickship">QuickShip Frames</a></li>
+                    <li><a href="https://www.americanframe.com/gallery-walls">Gallery Walls</a></li>
+                    <li><a href="https://www.americanframe.com/picture-frames/clearance">Sale</a></li>
+                  </ul>
+      </details>
+            <details class="footer-col" data-footer-col>
+        <summary class="footer-col__title">Support<svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+        <ul class="footer-col__links">
+                    <li><a href="https://www.americanframe.com/contact-us">Contact Us</a></li>
+                    <li><a href="https://www.americanframe.com/sales/guest/form">Check Order Status</a></li>
+                    <li><a href="https://learn.americanframe.com/hc" target="_blank" rel="noopener">Help Center</a></li>
+                    <li><a href="https://www.americanframe.com/faq">FAQ</a></li>
+                    <li><a href="https://www.americanframe.com/printing-faq">FAQ - Printing</a></li>
+                    <li><a href="https://www.americanframe.com/returns-and-exchanges">Returns &amp; Exchanges</a></li>
+                    <li><a href="https://www.americanframe.com/shippingdetails">Shipping &amp; Deadlines</a></li>
+                  </ul>
+      </details>
+            <details class="footer-col" data-footer-col>
+        <summary class="footer-col__title">About<svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+        <ul class="footer-col__links">
+                    <li><a href="https://www.americanframe.com/about-us">About Us</a></li>
+                    <li><a href="https://www.americanframe.com/american-frame-story">American Frame Story</a></li>
+                    <li><a href="https://www.americanframe.com/brand-promise">Brand Promise</a></li>
+                    <li><a href="https://www.americanframe.com/careers">Careers</a></li>
+                    <li><a href="https://www.americanframe.com/press">Press</a></li>
+                    <li><a href="https://www.americanframe.com/customer-reviews">Reviews</a></li>
+                    <li><a href="https://www.americanframe.com/featured-artists">Featured Artists</a></li>
+                  </ul>
+      </details>
+            <details class="footer-col" data-footer-col>
+        <summary class="footer-col__title">Resources<svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg></summary>
+        <ul class="footer-col__links">
+                    <li><a href="https://www.americanframe.com/picture-frames/gift-cards">Gift Cards</a></li>
+                    <li><a href="https://www.americanframe.com/resources/assembly-instructions">Assembly Instructions</a></li>
+                    <li><a href="https://www.americanframe.com/pictureframeblog">Blog</a></li>
+                    <li><a href="https://www.americanframe.com/resources/glossary-of-terms">Glossary of Terms</a></li>
+                    <li><a href="https://www.americanframe.com/a-simple-guide-for-custom-framing">DIY Framing Guide</a></li>
+                    <li><a href="https://www.americanframe.com/same-day-shipping-for-custom-picture-frames">Same-Day Shipping</a></li>
+                    <li><a href="https://learn.americanframe.com/alliance-discount" target="_blank" rel="noopener">Artist Discounts</a></li>
+                  </ul>
+      </details>
+          </div>
+
+        <!-- Press + partner -->
+    <div class="footer-press">
+      <div class="footer-press__group footer-press__group--press">
+        <p class="footer-press__label">As featured in</p>
+        <ul class="footer-press__logos">
+                    <li><img src="assets/images/press/the-strategist.png" alt="The Strategist" width="183" height="45" loading="lazy"></li>
+                    <li><img src="assets/images/press/architectural-digest_op.png" alt="Architectural Digest" width="91" height="53" loading="lazy"></li>
+                    <li><img src="assets/images/press/martha-stewart-logo-2.png" alt="Martha Stewart" width="139" height="53" loading="lazy"></li>
+                    <li><img src="assets/images/press/tma-new.png" alt="Toledo Museum of Art" width="151" height="53" loading="lazy"></li>
+                  </ul>
+      </div>
+      <div class="footer-press__group footer-press__group--partner">
+        <p class="footer-press__label">Gallery Wall Partner</p>
+        <a class="footer-press__partner" href="https://www.americanframe.com/gallery-walls"><img src="assets/images/press/R_B_Logo_PNG_White_op.png" alt="Room &amp; Board" width="220" height="35" loading="lazy"></a>
+      </div>
+    </div>
+    
+    <!-- Social + legal -->
+    <div class="footer-bottom">
+      <ul class="social" aria-label="American Frame on social media">
+                <li><a class="social__link" href="https://facebook.com/americanframe" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-facebook"></use></svg><span class="sr-only">Facebook (opens in a new tab)</span></a></li>
+                <li><a class="social__link" href="https://www.instagram.com/americanframe" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"></use></svg><span class="sr-only">Instagram (opens in a new tab)</span></a></li>
+                <li><a class="social__link" href="https://pinterest.com/americanframe/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pinterest"></use></svg><span class="sr-only">Pinterest (opens in a new tab)</span></a></li>
+                <li><a class="social__link" href="https://www.youtube.com/americanframe" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-youtube"></use></svg><span class="sr-only">YouTube (opens in a new tab)</span></a></li>
+                <li><a class="social__link" href="https://twitter.com/americanframe" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-x"></use></svg><span class="sr-only">X (Twitter) (opens in a new tab)</span></a></li>
+                <li><a class="social__link" href="https://www.linkedin.com/company/american-frame-corp-" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg><span class="sr-only">LinkedIn (opens in a new tab)</span></a></li>
+              </ul>
+      <ul class="footer-bottom__links">
+                <li><a href="https://www.americanframe.com/privacy-policy">Privacy Policy</a></li>
+                <li><a href="https://www.americanframe.com/accessibility-statement">Accessibility Statement</a></li>
+                <li><a href="https://www.americanframe.com/terms-of-use">Terms of Use</a></li>
+                <li><a href="https://www.americanframe.com/do-not-sell-or-share-my-personal-information">Do Not Sell or Share My Information</a></li>
+                <li><button type="button" class="link-btn" data-cookie-settings>Cookie Settings</button></li>
+      </ul>
+      <div class="footer-bottom__trust">
+        <ul class="payments" aria-label="We accept">
+                    <li class="payments__item" title="Visa"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-visa"></use></svg><span class="sr-only">Visa</span></li>
+                    <li class="payments__item" title="Mastercard"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-mastercard"></use></svg><span class="sr-only">Mastercard</span></li>
+                    <li class="payments__item" title="American Express"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-amex"></use></svg><span class="sr-only">American Express</span></li>
+                    <li class="payments__item" title="Discover"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-discover"></use></svg><span class="sr-only">Discover</span></li>
+                    <li class="payments__item" title="PayPal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-paypal"></use></svg><span class="sr-only">PayPal</span></li>
+                    <li class="payments__item" title="Apple Pay"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-applepay"></use></svg><span class="sr-only">Apple Pay</span></li>
+                    <li class="payments__item" title="Google Pay"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pay-googlepay"></use></svg><span class="sr-only">Google Pay</span></li>
+                  </ul>
+        <img class="footer-bottom__bbb" src="assets/images/brand/seal-for-372_op.png" alt="BBB Accredited Business, BBB Rating A+" width="300" height="68" loading="lazy">
+      </div>
+      <p class="footer-bottom__copy">© 2026 American Frame Corporation. All Rights Reserved.</p>
+    </div>
+  </div>
+
+  <span class="footer-wordmark" aria-hidden="true">American Frame</span>
+</footer>
+
+<!-- Back to top (appears after scrolling) -->
+<a class="to-top" href="#main" data-to-top aria-label="Back to top">
+  <span class="to-top__mat" aria-hidden="true">
+    <span class="to-top__window"><span class="to-top__fill"></span><svg class="icon icon--sm to-top__icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up"></use></svg></span>
+  </span>
+  <span class="to-top__label" aria-hidden="true">Top</span>
+</a>
+</body>
+</html>
